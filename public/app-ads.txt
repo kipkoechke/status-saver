@@ -1,0 +1,7 @@
+OWNERDOMAIN=status-saver-sand.vercel.app
+
+# Meta Audience Network
+facebook.com, 172621372606321, DIRECT, c3e20eee3f780d68
+
+# Unity LevelPlay / ironSource
+ironsrc.com, 673967, DIRECT
